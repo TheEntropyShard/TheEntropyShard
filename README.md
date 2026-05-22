@@ -1,0 +1,2 @@
+YouTube: @theentropyshard
+Discord: @theentropyshard
